@@ -1,0 +1,9 @@
+timestamp,username,status,source_ip
+2026-12-06 09:00:00,student1,success,192.0.2.10
+2026-12-06 09:01:00,student2,failure,192.0.2.20
+2026-12-06 09:10:00,testuser,failure,198.51.100.25
+2026-12-06 09:12:00,testuser,failure,198.51.100.25
+2026-12-06 09:14:00,testuser,failure,198.51.100.25
+2026-12-06 09:16:00,testuser,failure,198.51.100.25
+2026-12-06 09:18:00,testuser,failure,198.51.100.25
+2026-12-06 09:20:00,student1,success,192.0.2.10
