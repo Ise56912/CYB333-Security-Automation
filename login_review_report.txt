@@ -1,0 +1,24 @@
+Python Login Record Review
+All timestamps are UTC.
+Rule: at least 5 failures for the same username and IP
+within 10 minutes, including the exact boundary.
+
+Valid records: 8
+Successful sign-ins: 2
+Failed sign-ins: 6
+Skipped records: 0
+Alerted username/IP pairs: 1
+
+Only the largest qualifying window per pair is shown.
+For equal counts, the earliest window is kept.
+
+Username: testuser
+Source IP: 198.51.100.25
+Failures in window: 5
+First failure: 2026-12-06 09:10:00
+Last failure: 2026-12-06 09:18:00
+
+Alerts need human review; this pattern does not prove an attack.
+
+Skipped record details:
+None.
